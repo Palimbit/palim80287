@@ -1,0 +1,3 @@
+[submodule "vendor/palim8087"]
+	path = vendor/palim8087
+	url = https://github.com/Palimbit/palim8087.git
